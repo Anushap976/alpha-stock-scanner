@@ -1,26 +1,26 @@
 {
-    "last_updated": "2026-11-28 03:34",
+    "last_updated": "2026-12-01 03:29",
     "picks": [
         {
-            "ticker": "TSLA",
-            "price": 400.0,
-            "score": 2,
-            "reason": "Price Cross SMA20",
-            "rsi": 62.8
+            "ticker": "GOOGL",
+            "price": 295.16,
+            "score": 3,
+            "reason": "Price Cross SMA20, High Volume",
+            "rsi": 53.6
         },
         {
-            "ticker": "META",
-            "price": 628.96,
+            "ticker": "MSFT",
+            "price": 487.2,
             "score": 2,
-            "reason": "Price Cross SMA20",
-            "rsi": 54.1
+            "reason": "Deeply Oversold",
+            "rsi": 20.2
         },
         {
-            "ticker": "PLTR",
-            "price": 172.17,
+            "ticker": "AMZN",
+            "price": 258.74,
             "score": 2,
             "reason": "Price Cross SMA20",
-            "rsi": 58.4
+            "rsi": 45.1
         }
     ]
 }
