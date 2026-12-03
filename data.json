@@ -1,12 +1,19 @@
 {
-    "last_updated": "2026-12-02 11:31",
+    "last_updated": "2026-12-03 15:33",
     "picks": [
         {
+            "ticker": "AMD",
+            "price": 477.73,
+            "score": 3,
+            "reason": "Low RSI, Price Cross SMA20",
+            "rsi": 35.6
+        },
+        {
             "ticker": "MSFT",
-            "price": 475.46,
+            "price": 467.14,
             "score": 2,
             "reason": "Deeply Oversold",
-            "rsi": 20.3
+            "rsi": 20.2
         }
     ]
 }
