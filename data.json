@@ -1,12 +1,12 @@
 {
-    "last_updated": "2026-12-05 02:56",
+    "last_updated": "2026-12-08 02:45",
     "picks": [
         {
             "ticker": "MSFT",
-            "price": 450.0,
+            "price": 458.57,
             "score": 2,
             "reason": "Deeply Oversold",
-            "rsi": 16.3
+            "rsi": 23.7
         }
     ]
 }
