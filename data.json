@@ -1,19 +1,4 @@
 {
-    "last_updated": "2026-12-11 06:20",
-    "picks": [
-        {
-            "ticker": "MSFT",
-            "price": 441.6,
-            "score": 2,
-            "reason": "Deeply Oversold",
-            "rsi": 30.0
-        },
-        {
-            "ticker": "NFLX",
-            "price": 59.99,
-            "score": 2,
-            "reason": "Price Cross SMA20",
-            "rsi": 56.3
-        }
-    ]
+    "last_updated": "2026-12-12 06:18",
+    "picks": []
 }
