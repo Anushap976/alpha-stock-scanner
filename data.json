@@ -1,40 +1,26 @@
 {
-    "last_updated": "2026-12-16 21:29",
+    "last_updated": "2026-12-17 01:53",
     "picks": [
         {
             "ticker": "AAPL",
-            "price": 326.57,
+            "price": 327.68,
             "score": 2,
             "reason": "Deeply Oversold",
-            "rsi": 21.7
+            "rsi": 24.5
         },
         {
             "ticker": "MSFT",
-            "price": 422.29,
+            "price": 422.28,
             "score": 2,
             "reason": "Deeply Oversold",
-            "rsi": 23.9
+            "rsi": 22.8
         },
         {
             "ticker": "NVDA",
-            "price": 123.28,
+            "price": 119.22,
             "score": 2,
             "reason": "Deeply Oversold",
-            "rsi": 27.9
-        },
-        {
-            "ticker": "AMD",
-            "price": 454.45,
-            "score": 2,
-            "reason": "Price Cross SMA20",
-            "rsi": 58.4
-        },
-        {
-            "ticker": "NFLX",
-            "price": 59.6,
-            "score": 2,
-            "reason": "Price Cross SMA20",
-            "rsi": 50.7
+            "rsi": 20.3
         }
     ]
 }
