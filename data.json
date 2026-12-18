@@ -1,26 +1,12 @@
 {
-    "last_updated": "2026-12-17 22:02",
+    "last_updated": "2026-12-18 17:57",
     "picks": [
         {
-            "ticker": "AAPL",
-            "price": 328.73,
-            "score": 2,
-            "reason": "Deeply Oversold",
-            "rsi": 20.5
-        },
-        {
-            "ticker": "GOOGL",
-            "price": 279.92,
-            "score": 2,
-            "reason": "Price Cross SMA20",
-            "rsi": 53.0
-        },
-        {
-            "ticker": "AMZN",
-            "price": 259.43,
-            "score": 2,
-            "reason": "Price Cross SMA20",
-            "rsi": 55.7
+            "ticker": "TSLA",
+            "price": 390.11,
+            "score": 3,
+            "reason": "Low RSI, Price Cross SMA20",
+            "rsi": 41.3
         }
     ]
 }
