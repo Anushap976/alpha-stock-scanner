@@ -1,12 +1,12 @@
 {
-    "last_updated": "2026-12-23 23:48",
+    "last_updated": "2026-12-24 19:21",
     "picks": [
         {
-            "ticker": "MSFT",
-            "price": 460.21,
-            "score": 3,
-            "reason": "Low RSI, Price Cross SMA20",
-            "rsi": 44.4
+            "ticker": "AAPL",
+            "price": 345.67,
+            "score": 2,
+            "reason": "Price Cross SMA20",
+            "rsi": 49.8
         }
     ]
 }
