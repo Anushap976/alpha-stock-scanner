@@ -1,12 +1,4 @@
 {
-    "last_updated": "2026-12-25 23:25",
-    "picks": [
-        {
-            "ticker": "AAPL",
-            "price": 345.67,
-            "score": 2,
-            "reason": "Price Cross SMA20",
-            "rsi": 49.8
-        }
-    ]
+    "last_updated": "2026-12-28 23:09",
+    "picks": []
 }
